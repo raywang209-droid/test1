@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wan Lab - Try Skills</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400;1,600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #080808;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+    .page {
+      position: relative;
+      width: 1440px;
+      height: 833px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .pro-text {
+      background: linear-gradient(136.95deg, #ffffff 28.6%, #9cb9ff 42.1%, #c0ace1 52.4%, #ffffff 64.3%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    /* Mask-based icon rendering */
+    .icon-mask {
+      -webkit-mask-repeat: no-repeat;
+      mask-repeat: no-repeat;
+      -webkit-mask-size: 20px 20px;
+      mask-size: 20px 20px;
+      -webkit-mask-position: center;
+      mask-position: center;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ── Background image grid (SphereGrid) ── -->
+  <div class="absolute inset-0" style="height:833px; display:grid; grid-template-columns:repeat(8,1fr); grid-template-rows:repeat(2,1fr); gap:4px; background:#0d0d0f;">
+    <div style="background:url('https://www.figma.com/api/mcp/asset/d358a4e0-d6c3-4aac-8c2a-d24eff24e13c') center/cover no-repeat; filter:brightness(0.55);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/fe703cdb-aa61-4b90-85ec-c137573cb3fe') center/cover no-repeat; filter:brightness(0.55);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/6e314139-f8d0-4dd1-a05d-28182b163fb3') center/cover no-repeat; filter:brightness(0.55);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/d358a4e0-d6c3-4aac-8c2a-d24eff24e13c') center 20%/cover no-repeat; filter:brightness(0.4);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/fe703cdb-aa61-4b90-85ec-c137573cb3fe') center 80%/cover no-repeat; filter:brightness(0.4);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/6e314139-f8d0-4dd1-a05d-28182b163fb3') center/cover no-repeat; filter:brightness(0.35);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/d358a4e0-d6c3-4aac-8c2a-d24eff24e13c') center/cover no-repeat; filter:brightness(0.5);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/fe703cdb-aa61-4b90-85ec-c137573cb3fe') center/cover no-repeat; filter:brightness(0.45);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/fe703cdb-aa61-4b90-85ec-c137573cb3fe') center/cover no-repeat; filter:brightness(0.5);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/6e314139-f8d0-4dd1-a05d-28182b163fb3') center/cover no-repeat; filter:brightness(0.5);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/d358a4e0-d6c3-4aac-8c2a-d24eff24e13c') center/cover no-repeat; filter:brightness(0.45);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/fe703cdb-aa61-4b90-85ec-c137573cb3fe') center/cover no-repeat; filter:brightness(0.35);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/6e314139-f8d0-4dd1-a05d-28182b163fb3') center/cover no-repeat; filter:brightness(0.4);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/d358a4e0-d6c3-4aac-8c2a-d24eff24e13c') center/cover no-repeat; filter:brightness(0.45);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/fe703cdb-aa61-4b90-85ec-c137573cb3fe') center/cover no-repeat; filter:brightness(0.4);"></div>
+    <div style="background:url('https://www.figma.com/api/mcp/asset/6e314139-f8d0-4dd1-a05d-28182b163fb3') center/cover no-repeat; filter:brightness(0.5);"></div>
+  </div>
+
+  <!-- ── Left gradient overlay ── -->
+  <div class="absolute left-0 top-0 h-full w-56 pointer-events-none"
+       style="background:linear-gradient(90deg,#080808 0%,#080808 40%,rgba(8,8,8,0) 100%);"></div>
+
+  <!-- ── Bottom gradient overlay ── -->
+  <div class="absolute bottom-0 left-0 right-0 pointer-events-none"
+       style="height:304px; transform:rotate(0deg);">
+    <div style="width:100%;height:100%;background:linear-gradient(to top,rgba(8,8,8,0.5) 0%,rgba(8,8,8,0.5) 40%,rgba(8,8,8,0) 100%);"></div>
+  </div>
+
+  <!-- ── Top Navigation (顶导) ── -->
+  <header class="absolute top-0 left-0 right-0 flex items-center justify-between px-6 py-4"
+          style="background:linear-gradient(to bottom,#0d0d0e,rgba(13,13,14,0));z-index:20;">
+    <!-- Logo -->
+    <img src="https://www.figma.com/api/mcp/asset/20671dcb-b8ad-4a1d-ab30-2017bf88e54e"
+         alt="Wan" width="74" height="28" class="block flex-shrink-0">
+
+    <!-- Right side nav items -->
+    <div class="flex items-center gap-3">
+      <!-- Guide icon -->
+      <div class="relative flex-shrink-0 w-8 h-8 flex items-center justify-center overflow-hidden">
+        <img src="https://www.figma.com/api/mcp/asset/46181099-11e5-46b2-bdc2-9070ff2d07b8"
+             alt="Guide" class="w-6 h-6 object-contain">
+      </div>
+
+      <!-- Bell icon with notification dot -->
+      <div class="relative flex-shrink-0 w-8 h-8 flex items-center justify-center overflow-hidden">
+        <img src="https://www.figma.com/api/mcp/asset/538b48b0-2d78-40a0-ac82-2cdccc1e9ce1"
+             alt="Messages" class="w-6 h-6 object-contain">
+        <img src="https://www.figma.com/api/mcp/asset/fe8c51a4-9e17-4d07-a8b1-14a7d5d6b79c"
+             alt="" class="absolute top-1 right-0.5 w-2 h-2">
+      </div>
+
+      <!-- Pro + Credits badge -->
+      <div class="relative flex items-center gap-2 h-8 px-3.5 rounded-full overflow-hidden flex-shrink-0"
+           style="backdrop-filter:blur(10px); background:rgba(38,38,44,0.4);">
+        <!-- shimmer layer -->
+        <div class="absolute inset-0 rounded-full overflow-hidden opacity-40 pointer-events-none">
+          <img src="https://www.figma.com/api/mcp/asset/59dd0bd7-daae-4b7f-b897-af04d2e42c88"
+               alt="" class="w-full h-full object-cover">
+        </div>
+        <span class="pro-text font-semibold text-base relative z-10"
+              style="font-family:'Crimson Pro',serif;">Pro</span>
+        <div class="w-px h-3 flex-shrink-0 relative z-10" style="background:rgba(255,255,255,0.1);"></div>
+        <div class="flex items-center gap-1 relative z-10">
+          <img src="https://www.figma.com/api/mcp/asset/66613424-e5d7-485e-8675-373352c4999c"
+               alt="" class="w-3.5 h-3.5 flex-shrink-0">
+          <span class="text-white text-sm font-medium leading-5"
+                style="font-family:'IBM Plex Sans',sans-serif;">1000</span>
+        </div>
+      </div>
+
+      <!-- User avatar -->
+      <div class="relative flex-shrink-0 w-8 h-8 rounded-full overflow-hidden"
+           style="border:1px solid #f7faff;">
+        <img src="https://www.figma.com/api/mcp/asset/a32322a0-16ef-4a88-8de0-a422c1842f5b"
+             alt="" class="absolute inset-0 w-full h-full object-cover">
+        <img src="https://www.figma.com/api/mcp/asset/06040f5a-2515-475d-b1b3-8bb2f0430c3e"
+             alt="Avatar" class="absolute bottom-0 left-[3%] right-0 h-2.5 object-cover rounded-sm">
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Left Sidebar (侧导航) ── -->
+  <aside class="absolute bottom-0 left-0 flex flex-col items-center justify-between pb-6 pt-3 px-3"
+         style="height:736px; z-index:20; width:54px;">
+    <!-- Nav items -->
+    <div class="flex flex-col gap-1 items-center w-full">
+      <!-- Explore -->
+      <div class="flex flex-col items-center justify-center gap-0.5 h-13 w-full p-1.5 cursor-pointer">
+        <img src="https://www.figma.com/api/mcp/asset/70e47855-b744-4f11-aadf-7be1c25c7075"
+             alt="" class="w-5 h-5 object-contain">
+        <span class="text-[10px] leading-3" style="color:rgba(255,255,255,0.8);font-family:'IBM Plex Sans',sans-serif;">Explore</span>
+      </div>
+      <!-- Generate -->
+      <div class="flex flex-col items-center justify-center gap-0.5 h-13 w-full p-1.5 cursor-pointer">
+        <img src="https://www.figma.com/api/mcp/asset/7d0614dd-9b3c-464b-b898-f004ad6be58a"
+             alt="" class="w-5 h-5 object-contain">
+        <span class="text-[10px] leading-3" style="color:rgba(255,255,255,0.8);font-family:'IBM Plex Sans',sans-serif;">Generate</span>
+      </div>
+      <!-- Canvas -->
+      <div class="flex flex-col items-center justify-center gap-0.5 h-13 w-full p-1.5 cursor-pointer">
+        <img src="https://www.figma.com/api/mcp/asset/34b68d3a-45a7-4287-b4a1-42855134de4d"
+             alt="" class="w-5 h-5 object-contain">
+        <span class="text-[10px] leading-3" style="color:rgba(255,255,255,0.8);font-family:'IBM Plex Sans',sans-serif;">Canvas</span>
+      </div>
+      <!-- Timeline -->
+      <div class="flex flex-col items-center justify-center gap-0.5 h-13 w-full p-1.5 cursor-pointer">
+        <img src="https://www.figma.com/api/mcp/asset/4b5e71a7-b913-410c-af31-621b31036f3b"
+             alt="" class="w-5 h-5 object-contain">
+        <span class="text-[10px] leading-3" style="color:rgba(255,255,255,0.8);font-family:'IBM Plex Sans',sans-serif;">Timeline</span>
+      </div>
+      <!-- Wan Lab (active) -->
+      <div class="flex flex-col items-center justify-center gap-0.5 h-13 w-full p-1.5 rounded-lg cursor-pointer"
+           style="background:rgba(38,38,44,0.5);">
+        <img src="https://www.figma.com/api/mcp/asset/04cd7f83-4ba6-42a0-8221-cb7951c3994d"
+             alt="" class="w-5 h-5 object-contain">
+        <span class="text-[10px] leading-3 text-white" style="font-family:'IBM Plex Sans',sans-serif;">Wan Lab</span>
+      </div>
+      <!-- Separator -->
+      <div class="flex items-center justify-center w-7 h-7 my-1">
+        <div class="h-px w-5" style="background:rgba(255,255,255,0.08);"></div>
+      </div>
+      <!-- Assets -->
+      <div class="flex flex-col items-center justify-center gap-0.5 h-13 w-full p-1.5 cursor-pointer">
+        <img src="https://www.figma.com/api/mcp/asset/b1b0334f-158b-49ad-be6a-ae083d0a0ade"
+             alt="" class="w-5 h-5 object-contain">
+        <span class="text-[10px] leading-3" style="color:rgba(255,255,255,0.8);font-family:'IBM Plex Sans',sans-serif;">Assets</span>
+      </div>
+      <!-- Favorite -->
+      <div class="flex flex-col items-center justify-center gap-0.5 h-13 w-full p-1.5 cursor-pointer">
+        <img src="https://www.figma.com/api/mcp/asset/b0e23f7e-bf98-4aa8-9c38-7188d9bbae2b"
+             alt="" class="w-5 h-5 object-contain">
+        <span class="text-[10px] leading-3" style="color:rgba(255,255,255,0.8);font-family:'IBM Plex Sans',sans-serif;">Favorite</span>
+      </div>
+    </div>
+
+    <!-- API button at bottom -->
+    <div class="flex items-center justify-center h-9 rounded-lg flex-shrink-0 w-full"
+         style="background:rgba(38,38,44,0.5);">
+      <span class="text-lg" style="color:#686b86;font-family:'Crimson Pro',serif;">API</span>
+    </div>
+  </aside>
+
+  <!-- ── Center Hero Content ── -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center gap-8 pointer-events-none"
+       style="z-index:10;">
+
+    <!-- Heading: "Try Skills in Wan Lab" -->
+    <div class="flex items-end gap-1 flex-shrink-0">
+      <!-- "Try " (regular) + "Skills " (italic) + "in" (regular) + " Wan L" (italic) -->
+      <p style="font-family:'Crimson Pro',serif;font-size:80px;color:white;letter-spacing:-1.12px;line-height:1;white-space:nowrap;margin:0;">
+        Try <em>Skills </em>in <em>Wan L</em>
+      </p>
+      <!-- Circular avatar replacing the "o" -->
+      <div class="flex-shrink-0 overflow-hidden rounded-full"
+           style="width:48px;height:48px;margin-bottom:6px;background:white;">
+        <img src="https://www.figma.com/api/mcp/asset/d358a4e0-d6c3-4aac-8c2a-d24eff24e13c"
+             alt="" style="width:80px;height:48px;object-fit:cover;margin-left:-16px;">
+      </div>
+      <p style="font-family:'Crimson Pro',serif;font-size:80px;color:white;font-style:italic;letter-spacing:-1.12px;line-height:1;white-space:nowrap;margin:0;">b</p>
+    </div>
+
+    <!-- Pill tags row -->
+    <div class="flex items-center gap-3 flex-shrink-0 pointer-events-auto">
+      <!-- Commercial Face -->
+      <div class="relative flex items-center gap-2 px-5 py-2 rounded-full overflow-hidden cursor-pointer"
+           style="background:rgba(38,38,44,0.5);box-shadow:inset 2px 2px 4px 0 rgba(255,255,255,0.08);">
+        <span class="text-white text-sm leading-5 whitespace-nowrap relative z-10"
+              style="font-family:'IBM Plex Sans',sans-serif;">Commercial Face</span>
+      </div>
+      <!-- Tyndall Effect -->
+      <div class="relative flex items-center gap-2 px-5 py-2 rounded-full overflow-hidden cursor-pointer"
+           style="background:rgba(38,38,44,0.5);box-shadow:inset 2px 2px 4px 0 rgba(255,255,255,0.08);">
+        <span class="text-white text-sm leading-5 whitespace-nowrap relative z-10"
+              style="font-family:'IBM Plex Sans',sans-serif;">Tyndall Effect</span>
+      </div>
+      <!-- Billboard -->
+      <div class="relative flex items-center gap-2 px-5 py-2 rounded-full overflow-hidden cursor-pointer"
+           style="background:rgba(38,38,44,0.5);box-shadow:inset 2px 2px 4px 0 rgba(255,255,255,0.08);">
+        <span class="text-white text-sm leading-5 whitespace-nowrap relative z-10"
+              style="font-family:'IBM Plex Sans',sans-serif;">Billboard</span>
+      </div>
+      <!-- View All… (with avatars) -->
+      <div class="relative flex items-center gap-2 pl-2 pr-5 py-2 rounded-full overflow-hidden cursor-pointer"
+           style="background:rgba(38,38,44,0.5);box-shadow:inset 2px 2px 4px 0 rgba(255,255,255,0.08);">
+        <!-- stacked avatars -->
+        <div class="flex items-center pr-3 flex-shrink-0">
+          <div class="w-5 h-5 rounded-full overflow-hidden bg-white -mr-3 border border-white z-10 flex-shrink-0">
+            <img src="https://www.figma.com/api/mcp/asset/d358a4e0-d6c3-4aac-8c2a-d24eff24e13c"
+                 alt="" class="w-full h-full object-cover">
+          </div>
+          <div class="w-5 h-5 rounded-full overflow-hidden bg-white -mr-3 border border-white z-20 flex-shrink-0">
+            <img src="https://www.figma.com/api/mcp/asset/fe703cdb-aa61-4b90-85ec-c137573cb3fe"
+                 alt="" class="w-full h-full object-cover">
+          </div>
+          <div class="w-5 h-5 rounded-full overflow-hidden bg-white border border-white z-30 flex-shrink-0">
+            <img src="https://www.figma.com/api/mcp/asset/6e314139-f8d0-4dd1-a05d-28182b163fb3"
+                 alt="" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <span class="text-white text-sm leading-5 whitespace-nowrap relative z-10"
+              style="font-family:'IBM Plex Sans',sans-serif;">View All…</span>
+      </div>
+      <!-- Just Try! (white button) -->
+      <div class="flex items-center gap-2 px-5 py-2 rounded-full cursor-pointer flex-shrink-0"
+           style="background:white;border:1px solid rgba(255,255,255,0.4);box-shadow:6px 0 10px 0 rgba(90,35,255,0.2),-6px 0 10px 0 rgba(0,204,255,0.2),0 0 20px 0 rgba(255,255,255,0.3);">
+        <img src="https://www.figma.com/api/mcp/asset/e43050a2-4487-4b8b-8175-dd890ef3778d"
+             alt="" class="w-5 h-5 flex-shrink-0">
+        <span class="text-black text-sm font-medium leading-5 whitespace-nowrap"
+              style="font-family:'IBM Plex Sans',sans-serif;">Just Try!</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Bottom Center Tab Bar ── -->
+  <div class="absolute bottom-5 flex items-center gap-0.5 rounded-full p-1"
+       style="left:50%;transform:translateX(-50%);background:rgba(38,38,44,0.5);z-index:20;">
+    <!-- Skills (active) -->
+    <div class="flex items-center justify-center px-6 py-2 rounded-full cursor-pointer"
+         style="background:rgba(255,255,255,0.2);">
+      <span class="text-white text-sm font-medium leading-5 whitespace-nowrap"
+            style="font-family:'IBM Plex Sans',sans-serif;">Skills</span>
+    </div>
+    <!-- Playground -->
+    <div class="flex items-center justify-center px-6 py-2 rounded-full cursor-pointer">
+      <span class="text-sm font-medium leading-5 whitespace-nowrap"
+            style="color:rgba(255,255,255,0.5);font-family:'IBM Plex Sans',sans-serif;">Playground</span>
+    </div>
+  </div>
+
+  <!-- ── Bottom Right Icon Buttons ── -->
+  <div class="absolute bottom-5 right-6 flex items-center gap-0.5 rounded-full p-1"
+       style="background:rgba(38,38,44,0.5);z-index:20;">
+    <!-- Button 1 (active) -->
+    <div class="flex items-center justify-center w-9 h-9 rounded-full cursor-pointer"
+         style="background:rgba(255,255,255,0.2);">
+      <img src="https://www.figma.com/api/mcp/asset/9fcdc7e7-fa2f-4b43-bc61-f971c26c921e"
+           alt="" class="w-5 h-5 object-contain">
+    </div>
+    <!-- Button 2 -->
+    <div class="flex items-center justify-center w-9 h-9 rounded-full cursor-pointer">
+      <img src="https://www.figma.com/api/mcp/asset/4f4ed3ed-8ef2-4167-bffa-7a0a5c60b0a8"
+           alt="" class="w-5 h-5 object-contain">
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
